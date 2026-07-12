@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 * **Cinematic Depth:** Enhances the original atmosphere without changing the classic look.
 * **Balanced Contrast:** Fixes washed-out areas to make colors and shadows pop naturally.
@@ -12,7 +12,7 @@
 
 ---
 
-## 📸 Comprehensive Visual Showcases
+##  Comprehensive Visual Showcases
 
 ###  Other Shaders (Heavy Blue Tint & Blown Highlights)
 
